@@ -1,0 +1,5 @@
+{
+  "name": "LeadGen Pro & Site Demo",
+  "description": "An automated lead generation and outreach dashboard that scrapes leads, generates custom website demos using Gemini, and drafts hyper-personalized outreach emails.",
+  "requestFramePermissions": []
+}
